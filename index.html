@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>琵琶轮指教练 · 五指颗粒分析</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪕</text></svg>" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">轮</span>
+          <div>
+            <h1>琵琶轮指教练</h1>
+            <p class="brand-sub">AudioWorklet 起音切割 · Web Worker 五指轮换推断 · 练习报告</p>
+          </div>
+        </div>
+        <div class="topbar-badges">
+          <span class="badge" id="engine-badge" title="起音检测运行位置">检测引擎：待导入</span>
+          <span class="badge badge-worker" id="worker-badge">归属推断：Worker</span>
+        </div>
+      </header>
+
+      <nav class="tabs" role="tablist" aria-label="分析步骤">
+        <button class="tab active" data-tab="import" role="tab" aria-selected="true">
+          <span class="tab-no">1</span><span class="tab-label">导入录音</span>
+        </button>
+        <button class="tab" data-tab="segment" role="tab" aria-selected="false" disabled>
+          <span class="tab-no">2</span><span class="tab-label">起音切割</span>
+        </button>
+        <button class="tab" data-tab="assign" role="tab" aria-selected="false" disabled>
+          <span class="tab-no">3</span><span class="tab-label">手指归属</span>
+        </button>
+        <button class="tab" data-tab="report" role="tab" aria-selected="false" disabled>
+          <span class="tab-no">4</span><span class="tab-label">练习报告</span>
+        </button>
+      </nav>
+
+      <main class="content">
+        <!-- 面板 1：导入 -->
+        <section class="panel active" id="panel-import" role="tabpanel">
+          <div class="card import-card">
+            <h2>导入一段轮指录音</h2>
+            <p class="muted">支持浏览器可解码的音频文件（WAV / MP3 / M4A / OGG 等）。建议 10 秒以上、尽量只录轮指。分析在本机完成，录音不会上传。</p>
+            <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="选择或拖入录音文件">
+              <div class="dropzone-icon" aria-hidden="true">🎵</div>
+              <p class="dropzone-title">把录音拖到这里，或点击选择文件</p>
+              <p class="muted small">也可以先用内置合成示例体验完整流程（含已知答案）</p>
+              <input type="file" id="file-input" accept="audio/*,.wav,.mp3,.m4a,.ogg,.flac" hidden />
+            </div>
+            <div class="import-actions">
+              <button class="btn btn-primary" id="pick-file-btn">选择录音文件</button>
+              <button class="btn btn-accent" id="demo-btn">载入内置合成示例（约 12 秒）</button>
+              <button class="btn btn-ghost" id="gen-corpus-hint" title="测试语料在 test-fixtures/corpus/test/">用测试语料里的 WAV</button>
+            </div>
+            <div class="file-meta" id="file-meta" hidden></div>
+            <div class="progress" id="progress" hidden>
+              <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+              <p class="progress-text" id="progress-text">准备中…</p>
+            </div>
+            <div class="error-box" id="error-box" hidden></div>
+            <div class="demo-truth" id="demo-truth" hidden></div>
+          </div>
+          <div class="card">
+            <h3>它会怎么分析</h3>
+            <ol class="howto">
+              <li><b>切割</b>：AudioWorklet 在音频线程逐帧计算对数能量突变与谱通量，自适应峰值拾取每一下弹奏，并用短能量包络细化时刻。</li>
+              <li><b>归属</b>：Web Worker 提取音高归一化的力量与音色特征，在“食→中→无名→小→拇”的整串轮换模型上做 Viterbi 联合解码，漏指自动标缺口并接回顺序，换弦/停顿分段不算漏指。</li>
+              <li><b>报告</b>：统计每指平均力量、落点间隔与变异、整串速度曲线，指出哪根手指偏重、偏轻或偏慢。</li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- 面板 2：切割 -->
+        <section class="panel" id="panel-segment" role="tabpanel" hidden>
+          <div class="card">
+            <div class="panel-head">
+              <h2>每一下弹奏是怎么切开的</h2>
+              <div class="player-controls">
+                <button class="btn btn-small" id="play-btn" title="播放/暂停">▶ 播放</button>
+                <span class="time-label" id="play-time">0.00 / 0.00</span>
+                <label class="zoom-label">缩放
+                  <input type="range" id="wave-zoom" min="1" max="10" step="1" value="2" />
+                </label>
+              </div>
+            </div>
+            <div class="canvas-scroll" id="wave-scroll">
+              <canvas id="wave-canvas"></canvas>
+              <div class="playhead" id="wave-playhead" hidden></div>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><i class="dot dot-onset"></i>检测到的弹奏点</span>
+              <span class="legend-item"><i class="dot dot-strong"></i>强起音</span>
+              <span class="muted small" id="wave-hint">点击波形可跳转，点击下方列表可定位</span>
+            </div>
+            <div class="stat-grid" id="segment-stats"></div>
+          </div>
+          <div class="card">
+            <h3>弹奏点列表</h3>
+            <div class="table-wrap">
+              <table class="data-table" id="onset-table">
+                <thead><tr><th>#</th><th>时间 (s)</th><th>强度</th><th>攻击能量</th><th>操作</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 面板 3：归属 -->
+        <section class="panel" id="panel-assign" role="tabpanel" hidden>
+          <div class="card">
+            <div class="panel-head">
+              <h2>每一下归到哪根手指</h2>
+              <div class="legend-row" id="finger-legend"></div>
+            </div>
+            <p class="muted small">五条泳道按手指着色，圆点位置是弹奏时刻、大小表示攻击能量；空心菱形是轮换序列推断出的漏指缺口。</p>
+            <div class="canvas-scroll">
+              <canvas id="lane-canvas"></canvas>
+            </div>
+          </div>
+          <div class="card">
+            <h3>轮换顺序链（按时间）</h3>
+            <div class="sequence-strip" id="sequence-strip"></div>
+            <div class="run-list" id="run-list"></div>
+          </div>
+          <div class="card" id="onset-detail-card">
+            <h3>选中的弹奏点</h3>
+            <div id="onset-detail" class="muted">点击上方任意色块或泳道圆点查看详情。</div>
+          </div>
+        </section>
+
+        <!-- 面板 4：报告 -->
+        <section class="panel" id="panel-report" role="tabpanel" hidden>
+          <div class="card">
+            <div class="panel-head">
+              <h2>练习报告</h2>
+              <div class="import-actions">
+                <button class="btn btn-small" id="copy-report-btn">复制诊断文本</button>
+                <button class="btn btn-small btn-primary" id="export-json-btn">导出 JSON 报告</button>
+              </div>
+            </div>
+            <div class="stat-grid" id="report-summary"></div>
+            <div class="summary-text" id="report-summaries"></div>
+          </div>
+          <div class="card">
+            <h3>五指力量与间隔</h3>
+            <div class="finger-cards" id="finger-cards"></div>
+          </div>
+          <div class="card">
+            <h3>整串速度变化</h3>
+            <div class="canvas-scroll"><canvas id="tempo-canvas"></canvas></div>
+            <p class="muted small" id="tempo-trend-text"></p>
+          </div>
+          <div class="card">
+            <h3>漏指与换弦边界</h3>
+            <div class="two-col">
+              <div>
+                <h4>漏指位置（<span id="gap-count">0</span>）</h4>
+                <ul class="event-list" id="gap-list"></ul>
+              </div>
+              <div>
+                <h4>串间换弦 / 停顿（<span id="boundary-count">0</span>）</h4>
+                <ul class="event-list" id="boundary-list"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>琵琶轮指教练 · 本地分析，音频不出本机</span>
+        <span id="footer-timing"></span>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,538 @@
+{
+  "generatedAt": "2026-12-02T18:40:40.406Z",
+  "threshold": {
+    "fingerAccuracy": 0.9,
+    "benchMs": 3000
+  },
+  "main": {
+    "recordings": 20,
+    "truthStrikes": 1567,
+    "detected": 1498,
+    "detection": {
+      "precision": 0.9252336448598131,
+      "recall": 0.8844926611359285,
+      "f1": 0.9044045676998369
+    },
+    "assignment": {
+      "accuracyMatched": 0.9357864357864358,
+      "accuracyE2E": 0.8276962348436503,
+      "correct": 1297,
+      "pairs": 1386
+    },
+    "joint": {
+      "correct": 1425,
+      "total": 1567,
+      "accuracy": 0.9093809827696235,
+      "coveredByGap": 84
+    },
+    "gaps": {
+      "truth": 31,
+      "predicted": 127,
+      "matched": 31,
+      "fingerCorrect": 27,
+      "recall": 1,
+      "precision": 0.2440944881889764,
+      "fingerAccuracy": 0.8709677419354839
+    },
+    "boundaries": {
+      "truth": 19,
+      "matched": 19,
+      "recall": 1,
+      "gapsNearBoundary": 5
+    },
+    "perRecording": [
+      {
+        "name": "test-fast40-changeString",
+        "durationSec": 5.8,
+        "strikes": 74,
+        "detected": 63,
+        "detF1": 0.8321,
+        "accMatched": 0.8246,
+        "accE2E": 0.6351,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 2,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 72
+      },
+      {
+        "name": "test-slow120-noMissing",
+        "durationSec": 5.5,
+        "strikes": 30,
+        "detected": 30,
+        "detF1": 1,
+        "accMatched": 1,
+        "accE2E": 1,
+        "gapRecall": 0,
+        "boundaryRecall": 1,
+        "runsPred": 1,
+        "runsTruth": 1,
+        "heaviest": 1,
+        "injectedHeaviest": 1,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 43
+      },
+      {
+        "name": "test-fourStrings-accel-missing",
+        "durationSec": 12.9,
+        "strikes": 124,
+        "detected": 124,
+        "detF1": 0.9355,
+        "accMatched": 0.9224,
+        "accE2E": 0.8629,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 4,
+        "runsTruth": 4,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 132
+      },
+      {
+        "name": "test-ritard-sameString-gap",
+        "durationSec": 7.7,
+        "strikes": 70,
+        "detected": 70,
+        "detF1": 0.9571,
+        "accMatched": 1,
+        "accE2E": 0.9571,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 2,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 73
+      },
+      {
+        "name": "test-random-01",
+        "durationSec": 3.6,
+        "strikes": 40,
+        "detected": 37,
+        "detF1": 0.8052,
+        "accMatched": 0.7742,
+        "accE2E": 0.6,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 1,
+        "runsTruth": 1,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 32
+      },
+      {
+        "name": "test-random-02",
+        "durationSec": 6.8,
+        "strikes": 91,
+        "detected": 81,
+        "detF1": 0.8488,
+        "accMatched": 0.8493,
+        "accE2E": 0.6813,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 2,
+        "heaviest": 1,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 74
+      },
+      {
+        "name": "test-random-03",
+        "durationSec": 12.5,
+        "strikes": 154,
+        "detected": 152,
+        "detF1": 0.9477,
+        "accMatched": 0.9931,
+        "accE2E": 0.9351,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 3,
+        "runsTruth": 3,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 136
+      },
+      {
+        "name": "test-random-04",
+        "durationSec": 13.7,
+        "strikes": 107,
+        "detected": 107,
+        "detF1": 0.8972,
+        "accMatched": 1,
+        "accE2E": 0.8972,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 2,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 114
+      },
+      {
+        "name": "test-random-05",
+        "durationSec": 6.6,
+        "strikes": 74,
+        "detected": 64,
+        "detF1": 0.8551,
+        "accMatched": 0.9492,
+        "accE2E": 0.7568,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 2,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 66
+      },
+      {
+        "name": "test-random-06",
+        "durationSec": 3.9,
+        "strikes": 33,
+        "detected": 32,
+        "detF1": 0.7385,
+        "accMatched": 0.4167,
+        "accE2E": 0.303,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 1,
+        "runsTruth": 1,
+        "heaviest": 1,
+        "injectedHeaviest": 0,
+        "lightest": 0,
+        "injectedLightest": 3,
+        "totalMs": 31
+      },
+      {
+        "name": "test-random-07",
+        "durationSec": 12.7,
+        "strikes": 121,
+        "detected": 119,
+        "detF1": 0.8917,
+        "accMatched": 0.9626,
+        "accE2E": 0.8512,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 3,
+        "runsTruth": 3,
+        "heaviest": 1,
+        "injectedHeaviest": 1,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 109
+      },
+      {
+        "name": "test-random-08",
+        "durationSec": 19.1,
+        "strikes": 134,
+        "detected": 134,
+        "detF1": 0.9552,
+        "accMatched": 1,
+        "accE2E": 0.9552,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 3,
+        "runsTruth": 3,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 153
+      },
+      {
+        "name": "test-random-09",
+        "durationSec": 5.8,
+        "strikes": 32,
+        "detected": 33,
+        "detF1": 0.9846,
+        "accMatched": 1,
+        "accE2E": 1,
+        "gapRecall": 0,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 1,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 45
+      },
+      {
+        "name": "test-random-10",
+        "durationSec": 4.8,
+        "strikes": 35,
+        "detected": 35,
+        "detF1": 1,
+        "accMatched": 1,
+        "accE2E": 1,
+        "gapRecall": 0,
+        "boundaryRecall": 1,
+        "runsPred": 1,
+        "runsTruth": 1,
+        "heaviest": 1,
+        "injectedHeaviest": 1,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 36
+      },
+      {
+        "name": "test-random-11",
+        "durationSec": 3.5,
+        "strikes": 26,
+        "detected": 26,
+        "detF1": 1,
+        "accMatched": 1,
+        "accE2E": 1,
+        "gapRecall": 0,
+        "boundaryRecall": 1,
+        "runsPred": 1,
+        "runsTruth": 1,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 26
+      },
+      {
+        "name": "test-random-12",
+        "durationSec": 10.7,
+        "strikes": 97,
+        "detected": 97,
+        "detF1": 0.9175,
+        "accMatched": 1,
+        "accE2E": 0.9175,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 2,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 90
+      },
+      {
+        "name": "test-random-13",
+        "durationSec": 3.2,
+        "strikes": 31,
+        "detected": 28,
+        "detF1": 0.8814,
+        "accMatched": 0.9615,
+        "accE2E": 0.8065,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 2,
+        "runsTruth": 1,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 27
+      },
+      {
+        "name": "test-random-14",
+        "durationSec": 12,
+        "strikes": 118,
+        "detected": 117,
+        "detF1": 0.9106,
+        "accMatched": 0.8972,
+        "accE2E": 0.8136,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 3,
+        "runsTruth": 3,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 101
+      },
+      {
+        "name": "test-random-15",
+        "durationSec": 8.7,
+        "strikes": 128,
+        "detected": 101,
+        "detF1": 0.8035,
+        "accMatched": 0.8913,
+        "accE2E": 0.6406,
+        "gapRecall": 1,
+        "boundaryRecall": 1,
+        "runsPred": 3,
+        "runsTruth": 3,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 4,
+        "injectedLightest": 3,
+        "totalMs": 76
+      },
+      {
+        "name": "test-random-16",
+        "durationSec": 4.3,
+        "strikes": 48,
+        "detected": 48,
+        "detF1": 0.9583,
+        "accMatched": 0.8261,
+        "accE2E": 0.7917,
+        "gapRecall": 0,
+        "boundaryRecall": 1,
+        "runsPred": 1,
+        "runsTruth": 1,
+        "heaviest": 0,
+        "injectedHeaviest": 0,
+        "lightest": 3,
+        "injectedLightest": 3,
+        "totalMs": 40
+      }
+    ]
+  },
+  "crossStyle": {
+    "recordings": 0,
+    "truthStrikes": 0,
+    "detected": 0,
+    "detection": {
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "assignment": {
+      "accuracyMatched": 0,
+      "accuracyE2E": 0,
+      "correct": 0,
+      "pairs": 0
+    },
+    "joint": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0,
+      "coveredByGap": 0
+    },
+    "gaps": {
+      "truth": 0,
+      "predicted": 0,
+      "matched": 0,
+      "fingerCorrect": 0,
+      "recall": 0,
+      "precision": 0,
+      "fingerAccuracy": 0
+    },
+    "boundaries": {
+      "truth": 0,
+      "matched": 0,
+      "recall": 0,
+      "gapsNearBoundary": 0
+    },
+    "perRecording": []
+  },
+  "bench": {
+    "durationSec": 120.72126984126984,
+    "medianMs": 1157,
+    "runs": [
+      {
+        "totalMs": 1131,
+        "detectMs": 674,
+        "featuresMs": 319,
+        "assignMs": 136,
+        "reportMs": 1,
+        "results": 1517
+      },
+      {
+        "totalMs": 1157,
+        "detectMs": 698,
+        "featuresMs": 330,
+        "assignMs": 127,
+        "reportMs": 2,
+        "results": 1517
+      },
+      {
+        "totalMs": 1221,
+        "detectMs": 700,
+        "featuresMs": 346,
+        "assignMs": 175,
+        "reportMs": 1,
+        "results": 1517
+      }
+    ]
+  },
+  "reportDiagnosis": {
+    "fast40_heaviestCorrect": true,
+    "fast40_lightestCorrect": true,
+    "fast40_reportHeaviest": 0,
+    "fast40_reportLightest": 3
+  },
+  "gates": [
+    {
+      "id": "strict-finger-accuracy>=90%",
+      "pass": true,
+      "value": "93.58% (1297/1386)"
+    },
+    {
+      "id": "joint-finger-coverage>=88%",
+      "pass": true,
+      "value": "90.94% (1425/1567, 网格补位 84)"
+    },
+    {
+      "id": "e2e-accuracy>=80%",
+      "pass": true,
+      "value": "82.77%"
+    },
+    {
+      "id": "detection-f1>=85%",
+      "pass": true,
+      "value": "90.44% (P=92.5 R=88.4)"
+    },
+    {
+      "id": "gap-recall>=95%",
+      "pass": true,
+      "value": "100.00% (31/31)"
+    },
+    {
+      "id": "gap-finger>=80%",
+      "pass": true,
+      "value": "87.10%"
+    },
+    {
+      "id": "boundary-recall=100%",
+      "pass": true,
+      "value": "19/19"
+    },
+    {
+      "id": "no-gap-near-boundary<=10",
+      "pass": true,
+      "value": "5"
+    },
+    {
+      "id": "bench-120s-median<3000ms",
+      "pass": true,
+      "value": "1157ms"
+    },
+    {
+      "id": "report-fast40-heaviest",
+      "pass": true,
+      "value": "heaviest=0"
+    },
+    {
+      "id": "report-fast40-lightest",
+      "pass": true,
+      "value": "lightest=3"
+    }
+  ],
+  "allPassed": true
+}

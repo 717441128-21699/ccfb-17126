@@ -1,0 +1,28 @@
+{
+  "name": "pipa-lunzhi-coach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "琵琶轮指练习分析工具：AudioWorklet 起音检测 + Web Worker 五指轮换归属 + 练习报告",
+  "scripts": {
+    "dev": "npm run build:worklet && vite",
+    "build:worklet": "node scripts/build-worklet.mjs",
+    "build": "npm run build:worklet && tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "gen": "tsx scripts/generate-corpus.ts",
+    "train": "tsx scripts/train-model.ts",
+    "evaluate": "tsx scripts/evaluate.ts",
+    "test": "tsx test/unit.ts",
+    "check": "npm run test && npm run evaluate && npm run build",
+    "smoke": "node scripts/browser-smoke.mjs",
+    "shots": "node scripts/browser-shots.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.65.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.2",
+    "vite": "^6.3.5"
+  }
+}

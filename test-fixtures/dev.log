@@ -1,0 +1,17 @@
+
+> pipa-lunzhi-coach@1.0.0 dev
+> npm run build:worklet && vite
+
+
+> pipa-lunzhi-coach@1.0.0 build:worklet
+> node scripts/build-worklet.mjs
+
+
+  public\worklets\onset-worklet.js  11.0kb
+
+Done in 7ms
+[build-worklet] -> D:\codex\runs\17126\workspace\public\worklets\onset-worklet.js
+
+  [32m[1mVITE[22m v6.4.6[39m  [2mready in [0m[1m294[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m

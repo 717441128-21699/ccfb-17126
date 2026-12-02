@@ -1,0 +1,393 @@
+{
+  "generatedAt": "2025-12-31T16:00:00.000Z",
+  "sampleRate": 44100,
+  "entries": [
+    {
+      "name": "train-01",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-01.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-01.truth.json",
+      "durationSec": 12.873537414965986,
+      "strikes": 97,
+      "missing": 2
+    },
+    {
+      "name": "train-02",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-02.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-02.truth.json",
+      "durationSec": 4.273083900226758,
+      "strikes": 50,
+      "missing": 1
+    },
+    {
+      "name": "train-03",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-03.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-03.truth.json",
+      "durationSec": 3.7486621315192745,
+      "strikes": 26,
+      "missing": 1
+    },
+    {
+      "name": "train-04",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-04.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-04.truth.json",
+      "durationSec": 12.750408163265305,
+      "strikes": 133,
+      "missing": 1
+    },
+    {
+      "name": "train-05",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-05.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-05.truth.json",
+      "durationSec": 12.048480725623582,
+      "strikes": 75,
+      "missing": 4
+    },
+    {
+      "name": "train-06",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-06.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-06.truth.json",
+      "durationSec": 7.880975056689342,
+      "strikes": 82,
+      "missing": 3
+    },
+    {
+      "name": "train-07",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-07.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-07.truth.json",
+      "durationSec": 7.116848072562358,
+      "strikes": 94,
+      "missing": 2
+    },
+    {
+      "name": "train-08",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-08.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-08.truth.json",
+      "durationSec": 4.238321995464853,
+      "strikes": 31,
+      "missing": 0
+    },
+    {
+      "name": "train-09",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-09.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-09.truth.json",
+      "durationSec": 4.855442176870748,
+      "strikes": 29,
+      "missing": 0
+    },
+    {
+      "name": "train-10",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-10.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-10.truth.json",
+      "durationSec": 4.843537414965986,
+      "strikes": 33,
+      "missing": 0
+    },
+    {
+      "name": "train-11",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-11.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-11.truth.json",
+      "durationSec": 8.529433106575963,
+      "strikes": 104,
+      "missing": 3
+    },
+    {
+      "name": "train-12",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-12.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-12.truth.json",
+      "durationSec": 7.080544217687075,
+      "strikes": 74,
+      "missing": 1
+    },
+    {
+      "name": "train-13",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-13.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-13.truth.json",
+      "durationSec": 10.932312925170068,
+      "strikes": 72,
+      "missing": 1
+    },
+    {
+      "name": "train-14",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-14.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-14.truth.json",
+      "durationSec": 15.522267573696146,
+      "strikes": 145,
+      "missing": 2
+    },
+    {
+      "name": "train-hard-01",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-01.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-01.truth.json",
+      "durationSec": 4.569138321995465,
+      "strikes": 54,
+      "missing": 1
+    },
+    {
+      "name": "train-hard-02",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-02.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-02.truth.json",
+      "durationSec": 6.914172335600907,
+      "strikes": 94,
+      "missing": 2
+    },
+    {
+      "name": "train-hard-03",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-03.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-03.truth.json",
+      "durationSec": 13.992879818594105,
+      "strikes": 119,
+      "missing": 4
+    },
+    {
+      "name": "train-hard-04",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-04.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-04.truth.json",
+      "durationSec": 4.046530612244898,
+      "strikes": 41,
+      "missing": 1
+    },
+    {
+      "name": "train-hard-05",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-05.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-05.truth.json",
+      "durationSec": 7.20140589569161,
+      "strikes": 95,
+      "missing": 2
+    },
+    {
+      "name": "train-hard-06",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-06.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-06.truth.json",
+      "durationSec": 13.551315192743765,
+      "strikes": 137,
+      "missing": 3
+    },
+    {
+      "name": "train-hard-07",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-07.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-07.truth.json",
+      "durationSec": 3.9082539682539683,
+      "strikes": 42,
+      "missing": 1
+    },
+    {
+      "name": "train-hard-08",
+      "split": "train",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-08.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\train\\train-hard-08.truth.json",
+      "durationSec": 6.444036281179138,
+      "strikes": 84,
+      "missing": 3
+    },
+    {
+      "name": "test-fast40-changeString",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-fast40-changeString.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-fast40-changeString.truth.json",
+      "durationSec": 5.818367346938776,
+      "strikes": 74,
+      "missing": 2
+    },
+    {
+      "name": "test-slow120-noMissing",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-slow120-noMissing.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-slow120-noMissing.truth.json",
+      "durationSec": 5.4963492063492065,
+      "strikes": 30,
+      "missing": 0
+    },
+    {
+      "name": "test-fourStrings-accel-missing",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-fourStrings-accel-missing.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-fourStrings-accel-missing.truth.json",
+      "durationSec": 12.87843537414966,
+      "strikes": 124,
+      "missing": 4
+    },
+    {
+      "name": "test-ritard-sameString-gap",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-ritard-sameString-gap.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-ritard-sameString-gap.truth.json",
+      "durationSec": 7.708866213151928,
+      "strikes": 70,
+      "missing": 2
+    },
+    {
+      "name": "test-random-01",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-01.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-01.truth.json",
+      "durationSec": 3.572108843537415,
+      "strikes": 40,
+      "missing": 2
+    },
+    {
+      "name": "test-random-02",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-02.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-02.truth.json",
+      "durationSec": 6.815827664399093,
+      "strikes": 91,
+      "missing": 3
+    },
+    {
+      "name": "test-random-03",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-03.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-03.truth.json",
+      "durationSec": 12.528616780045352,
+      "strikes": 154,
+      "missing": 1
+    },
+    {
+      "name": "test-random-04",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-04.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-04.truth.json",
+      "durationSec": 13.740566893424036,
+      "strikes": 107,
+      "missing": 1
+    },
+    {
+      "name": "test-random-05",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-05.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-05.truth.json",
+      "durationSec": 6.627324263038549,
+      "strikes": 74,
+      "missing": 2
+    },
+    {
+      "name": "test-random-06",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-06.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-06.truth.json",
+      "durationSec": 3.8697732426303855,
+      "strikes": 33,
+      "missing": 1
+    },
+    {
+      "name": "test-random-07",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-07.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-07.truth.json",
+      "durationSec": 12.650544217687075,
+      "strikes": 121,
+      "missing": 3
+    },
+    {
+      "name": "test-random-08",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-08.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-08.truth.json",
+      "durationSec": 19.092108843537414,
+      "strikes": 134,
+      "missing": 3
+    },
+    {
+      "name": "test-random-09",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-09.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-09.truth.json",
+      "durationSec": 5.821655328798186,
+      "strikes": 32,
+      "missing": 0
+    },
+    {
+      "name": "test-random-10",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-10.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-10.truth.json",
+      "durationSec": 4.79578231292517,
+      "strikes": 35,
+      "missing": 0
+    },
+    {
+      "name": "test-random-11",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-11.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-11.truth.json",
+      "durationSec": 3.4609297052154195,
+      "strikes": 26,
+      "missing": 0
+    },
+    {
+      "name": "test-random-12",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-12.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-12.truth.json",
+      "durationSec": 10.720090702947846,
+      "strikes": 97,
+      "missing": 2
+    },
+    {
+      "name": "test-random-13",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-13.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-13.truth.json",
+      "durationSec": 3.2104308390022678,
+      "strikes": 31,
+      "missing": 1
+    },
+    {
+      "name": "test-random-14",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-14.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-14.truth.json",
+      "durationSec": 12.048571428571428,
+      "strikes": 118,
+      "missing": 3
+    },
+    {
+      "name": "test-random-15",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-15.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-15.truth.json",
+      "durationSec": 8.698820861678005,
+      "strikes": 128,
+      "missing": 1
+    },
+    {
+      "name": "test-random-16",
+      "split": "test",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-16.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\test\\test-random-16.truth.json",
+      "durationSec": 4.272698412698412,
+      "strikes": 48,
+      "missing": 0
+    },
+    {
+      "name": "bench-120s",
+      "split": "bench",
+      "wav": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\bench\\bench-120s.wav",
+      "truth": "D:\\codex\\runs\\17126\\workspace\\test-fixtures\\corpus\\bench\\bench-120s.truth.json",
+      "durationSec": 120.72126984126984,
+      "strikes": 1554,
+      "missing": 12
+    }
+  ]
+}

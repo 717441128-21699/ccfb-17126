@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 构建产物与浏览器验证截图/日志（语料 WAV 与 eval-report.json 保留）
+dist/
+test-fixtures/*.png
+test-fixtures/preview.log
